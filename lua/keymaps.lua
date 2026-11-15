@@ -89,3 +89,9 @@ vim.keymap.set('n', 'gy', '<cmd>Glance type_definitions<CR>', { desc = '[G]lance
 
 -- Keymap for showing the documentation
 vim.keymap.set('n', '<leader>k', vim.lsp.buf.hover, { desc = 'LSP hover documentation' })
+
+-- Map <leader>w to save the current file
+vim.keymap.set("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
+
+-- Map <leader>q to quit the current window
+vim.keymap.set("n", "<leader>q", "<cmd>qa<CR>", { desc = "Quit all windows" })
