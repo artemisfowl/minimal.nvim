@@ -9,6 +9,15 @@ wk.setup({
 })
 
 wk.add({
+  { "<leader>s", group = "Search", mode = "n" },
+  {
+    "<leader>sk",
+    function()
+      require("telescope.builtin").keymaps()
+    end,
+    desc = "Search keymaps",
+    mode = "n",
+  },
   {
     "<leader>?",
     function()

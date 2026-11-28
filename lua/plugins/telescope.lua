@@ -59,3 +59,8 @@ vim.keymap.set("n", "<leader>sd", builtin.diagnostics, { desc = "Search Diagnost
 
 -- Search ALL system glyphs, emojis, and nerd fonts under <Space>si
 vim.keymap.set('n', '<leader>si', '<cmd>Telescope symbols<CR>', { desc = '[S]earch Universal [I]cons & Glyphs' })
+
+-- Search the keymaps
+vim.keymap.set('n', '<leader>sk', function()
+  require("telescope.builtin").keymaps()
+end, { desc = '[S]earch Universal [I]cons & Glyphs' })
