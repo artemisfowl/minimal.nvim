@@ -87,6 +87,9 @@ pack_add({
   -- For folding
   "kevinhwang91/nvim-ufo",
   "kevinhwang91/promise-async",
+
+  -- For checking the keys which are already configured
+  "folke/which-key.nvim",
 })
 
 -- Load individual plugin configurations from the plugins folder
